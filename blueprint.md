@@ -1,35 +1,36 @@
-# Toto Random Generator
+# Toto Random Generator (Prosperity Edition)
 
 ## Overview
 
-This project is a simple web application that generates random numbers for a lottery game. It's built using modern web technologies, including a Web Component for the main functionality, and features a responsive design with support for both light and dark themes.
+This project is a specialized lottery number generator designed with a focus on "Luck and Prosperity" (Huat), specifically tailored for the silver generation. It features high accessibility, culturally resonant aesthetics, and multi-language support (English, Mandarin, Teochew).
 
 ## Project Outline
 
 ### Style and Design
 
-*   **Layout:** A centered, clean interface.
-*   **Color Palette:** A dynamic color scheme supporting light (Day) and dark (Night) modes.
-*   **Typography:** System default sans-serif font.
-*   **Effects:** Multi-layered drop shadows, floral borders (Sunflowers/Roses), and glowing interactive elements.
+*   **Demographic Focus:** Chinese females, 60-70 years old (Housewives).
+*   **Aesthetics:** "Prosperity Red" and "Golden Wealth" color palette.
+*   **Patterns:** Subtle traditional Chinese cloud and coin patterns for a premium, auspicious feel.
+*   **Accessibility:** 
+    *   Extra-large, high-contrast typography.
+    *   Large, easy-to-tap interactive elements.
+    *   Clear, intuitive iconography.
+*   **Effects:** Golden "glow" effects on buttons and numbers to symbolize wealth.
 
 ### Features
 
-*   **Random Number Generation:** Generates 6 unique random numbers between 1 and 49.
-*   **Web Component:** Encapsulated `<lotto-generator>` custom element.
-*   **Theme Toggle:** Switch between Light (Day) and Dark (Night) modes.
-*   **Multi-Language TTS:** Read generated numbers in English, Mandarin, or Teochew dialect.
-*   **Persistence:** Saves theme and language preferences in `localStorage`.
+*   **Prosperity Generator:** Generates 6 unique numbers with an "Auspicious Roll" animation.
+*   **Multi-Language TTS:** Numbers read aloud in English, Mandarin, and Teochew dialect for maximum familiarity.
+*   **Theme Toggle:** Switch between "Day Luck" and "Night Prosperity".
+*   **Floral Border:** 
+    *   **Day:** Sunflowers (Vitality).
+    *   **Night:** Roses (Elegance/Love).
 
 ## Current Plan
 
-*   **Implement Multi-Language TTS:**
-    *   Add a language selection dropdown to the `lotto-generator`.
-    *   Map numbers 1-49 to Mandarin and Teochew pronunciations.
-    *   Integrate language detection and voice selection in the `speakNumbers` method.
-*   **Implement Accessibility Features:**
-    *   Add a Text-to-Speech button to the `lotto-generator`.
-*   **Implement Theme Support:**
-    *   Define CSS variables and implement the `theme-toggle` component.
-*   **Update UI:**
-    *   Add floral borders and improve visual design.
+*   **Cultural & Accessibility Overhaul:**
+    *   Update `style.css` with a Red/Gold palette and larger font sizes.
+    *   Add traditional Chinese background patterns.
+    *   Modify `main.js` labels to use culturally resonant terms (e.g., "Huat Ah!").
+    *   Enhance "Hear" button clarity.
+*   **Implement Multi-Language TTS:** Already implemented with English, Mandarin, and Teochew.
